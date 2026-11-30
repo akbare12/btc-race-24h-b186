@@ -16,4 +16,4 @@ k_vol 3.8, anchor offset -79 bps, TP +248 bps, SL 145 bps (positive), chunk $189
 
 ## Grade
 
-Grade-local (driver process, two executions): TBD — filled in after grading.
+Grade-local (driver process, two executions): net PnL +$8.082489, 4 trades, win rate 100%, max drawdown 0.53%, 0 rejected, fees $0.456926; at 2x fees net PnL +$7.622392. Guardrails met. L1 regrade reproduced byte for byte.
